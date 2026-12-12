@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/davis-github-app/static/css/main.f855e6bc.css",
+    "main.js": "/davis-github-app/static/js/main.8ada8fa7.js",
+    "static/js/453.35cae865.chunk.js": "/davis-github-app/static/js/453.35cae865.chunk.js",
+    "static/media/logo.svg": "/davis-github-app/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/davis-github-app/index.html",
+    "main.f855e6bc.css.map": "/davis-github-app/static/css/main.f855e6bc.css.map",
+    "main.8ada8fa7.js.map": "/davis-github-app/static/js/main.8ada8fa7.js.map",
+    "453.35cae865.chunk.js.map": "/davis-github-app/static/js/453.35cae865.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.8ada8fa7.js"
+  ]
+}
